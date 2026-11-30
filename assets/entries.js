@@ -8,6 +8,192 @@
 
 const LOGBOOK_ENTRIES = [
   {
+    date: "2026-11-30",
+    category: "User Guide",
+    title: "Revisi flowmap SIM Perencanaan",
+    body: "Melakukan revisi pada flowmap SIM Perencanaan dengan memperbaiki dan menyesuaikan bagian diagram yang masih kurang tepat agar alur proses dan peran tiap pengguna sesuai dengan kondisi sistem yang berjalan."
+  },
+  {
+    date: "2026-11-27",
+    category: "User Guide",
+    title: "Merapikan susunan & redaksi panduan",
+    body: "Masih meneruskan penyusunan user guide untuk sistem Perencanaan UNMAS dengan merapikan susunan dan redaksi penjelasan pada setiap bagian panduan agar konsisten, runtut, dan mudah dipahami oleh pengguna."
+  },
+  {
+    date: "2026-11-26",
+    category: "User Guide",
+    title: "Memeriksa kelengkapan & kejelasan panduan",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan memeriksa kembali kelengkapan dan kejelasan poin-poin panduan penggunaan, serta memperbaiki bagian yang masih perlu disesuaikan dengan alur sistem."
+  },
+  {
+    date: "2026-11-25",
+    category: "User Guide",
+    title: "Menyelaraskan panduan dengan flowmap",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan menyelaraskan poin-poin panduan penggunaan dengan flowmap yang telah dibuat, agar penjelasan setiap alur lebih lengkap dan mudah diikuti pengguna."
+  },
+  {
+    date: "2026-11-24",
+    category: "User Guide",
+    title: "Memeriksa kesesuaian flowmap dengan sistem",
+    body: "Masih melanjutkan pengerjaan flowmap SIM Perencanaan dengan memeriksa kembali kesesuaian alur pada diagram dengan fitur dan proses yang berjalan di sistem, serta merapikan bagian yang masih perlu disesuaikan."
+  },
+  {
+    date: "2026-11-23",
+    category: "User Guide",
+    title: "Meninjau & menyempurnakan flowmap",
+    body: "Melanjutkan pengerjaan flowmap SIM Perencanaan dengan meninjau kembali dan menyempurnakan diagram yang telah dibuat agar alur proses dan peran tiap pengguna tergambar lebih jelas serta konsisten antar modul."
+  },
+  {
+    date: "2026-11-20",
+    category: "User Guide",
+    title: "Flowmap Review & Finalisasi Program",
+    body: "Melanjutkan pengerjaan flowmap SIM Perencanaan untuk alur Review dan Finalisasi Program, yang mencakup tahapan persetujuan berjenjang dari Koprodi hingga Rektor, serta alur Proposal Kegiatan Mahasiswa dari tingkat prodi hingga universitas."
+  },
+  {
+    date: "2026-11-19",
+    category: "User Guide",
+    title: "Flowmap Data Master & alur hulu anggaran",
+    body: "Mengerjakan flowmap SIM Perencanaan untuk modul Data Master (IKU dan Item Master) serta alur hulu anggaran, yaitu penyusunan kerangka dan IKU, perhitungan pendapatan, hingga penetapan pagu alokasi."
+  },
+  {
+    date: "2026-11-18",
+    category: "User Guide",
+    title: "Finalisasi flowmap modul Subsidi & Monev Realisasi",
+    body: "Melanjutkan pengerjaan diagram flowmap untuk modul Subsidi serta melakukan finalisasi, dan juga mengerjakan flowmap untuk modul Monev Realisasi pada sistem Perencanaan UNMAS agar alur prosesnya tergambar lengkap dan sesuai dengan fungsi sistem."
+  },
+  {
+    date: "2026-11-17",
+    category: "User Guide",
+    title: "Melengkapi flow diagram user guide",
+    body: "Melanjutkan pengerjaan flow diagram pada user guide sistem Perencanaan UNMAS dengan melengkapi dan merapikan alur proses agar tahapan penggunaan sistem tergambar lebih jelas dan sesuai dengan poin-poin panduan."
+  },
+  {
+    date: "2026-11-16",
+    category: "Dashboard",
+    title: "Melanjutkan tampilan data & grafik dashboard",
+    body: "Melakukan pengerjaan proyek dashboard dengan melanjutkan penyusunan tampilan data dan grafik pada dashboard kepegawaian agar informasi yang ditampilkan lebih lengkap dan mudah dibaca."
+  },
+  {
+    date: "2026-11-13",
+    category: "User Guide",
+    title: "Diagram flow teknis: modul Pagu & Review Approval",
+    body: "Melanjutkan pengerjaan diagram flow sisi teknis untuk sistem Perencanaan UNMAS, dengan fokus memetakan alur proses pada modul Pagu serta modul Review dan Approval."
+  },
+  {
+    date: "2026-11-12",
+    category: "User Guide",
+    title: "Diagram flow teknis: interaksi antar komponen",
+    body: "Melakukan pengerjaan diagram flow sisi teknis untuk sistem Perencanaan UNMAS dengan memetakan alur proses di balik sistem, seperti interaksi antar komponen dan tahapan pemrosesan data."
+  },
+  {
+    date: "2026-11-11",
+    category: "User Guide",
+    title: "Merapikan format & redaksi panduan",
+    body: "Masih meneruskan penyusunan user guide sistem Perencanaan UNMAS dengan merapikan format dan redaksi panduan penggunaan agar konsisten dan mudah dipahami oleh pengguna."
+  },
+  {
+    date: "2026-11-10",
+    category: "User Guide",
+    title: "Memeriksa kelengkapan panduan tiap role",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan memeriksa kembali kelengkapan panduan pada setiap role pengguna serta memperbaiki bagian yang masih perlu disesuaikan."
+  },
+  {
+    date: "2026-11-09",
+    category: "User Guide",
+    title: "Menyempurnakan susunan poin panduan",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan menyempurnakan susunan dan penjelasan pada poin-poin panduan penggunaan agar lebih runtut dan mudah dipahami oleh pengguna."
+  },
+  {
+    date: "2026-11-06",
+    category: "User Guide",
+    title: "Peninjauan akhir seluruh isi panduan",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan melakukan peninjauan akhir terhadap seluruh isi panduan agar lengkap, konsisten, dan sesuai dengan fitur yang tersedia pada sistem."
+  },
+  {
+    date: "2026-11-05",
+    category: "Dashboard",
+    title: "Melengkapi tampilan data & grafik read-only",
+    body: "Meneruskan pengerjaan dashboard kepegawaian dengan melengkapi tampilan data dan grafik yang bersifat read only, sambil tetap menyempurnakan user guide sistem Perencanaan UNMAS agar sesuai dengan fitur yang tersedia."
+  },
+  {
+    date: "2026-11-04",
+    category: "User Guide",
+    title: "Menyempurnakan panduan & kembali ke dashboard kepegawaian",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan menyempurnakan poin-poin panduan penggunaan, serta mulai kembali mengerjakan dashboard kepegawaian pada bagian yang masih tersisa."
+  },
+  {
+    date: "2026-11-03",
+    category: "User Guide",
+    title: "Memeriksa kesesuaian panduan dengan fitur sistem",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan memeriksa kembali kesesuaian isi panduan dengan fitur pada sistem serta memperbaiki bagian penjelasan yang masih kurang jelas."
+  },
+  {
+    date: "2026-11-02",
+    category: "User Guide",
+    title: "Menyempurnakan kembali isi panduan",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan menyempurnakan kembali isi panduan penggunaan agar lebih lengkap, rapi, dan mudah dipahami oleh pengguna."
+  },
+  {
+    date: "2026-10-30",
+    category: "User Guide",
+    title: "Peninjauan akhir isi panduan Perencanaan",
+    body: "Masih mengerjakan user guide sistem Perencanaan UNMAS dengan melakukan peninjauan akhir terhadap isi panduan agar sesuai dengan alur sistem dan konsisten di setiap bagiannya."
+  },
+  {
+    date: "2026-10-29",
+    category: "User Guide",
+    title: "Menyempurnakan redaksi penjelasan user guide",
+    body: "Meneruskan penyusunan user guide sistem Perencanaan UNMAS dengan menyempurnakan susunan dan redaksi penjelasan agar alur penggunaan sistem lebih runtut dan mudah diikuti."
+  },
+  {
+    date: "2026-10-28",
+    category: "User Guide",
+    title: "Melengkapi bagian panduan yang belum tersusun",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan melengkapi panduan penggunaan pada beberapa bagian yang belum tersusun secara lengkap."
+  },
+  {
+    date: "2026-10-27",
+    category: "User Guide",
+    title: "Memeriksa kesesuaian panduan dengan alur sistem",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan memeriksa kembali kesesuaian isi panduan dengan alur sistem serta merapikan penjelasan pada setiap bagian agar lebih jelas bagi pengguna."
+  },
+  {
+    date: "2026-10-26",
+    category: "User Guide",
+    title: "Menyempurnakan kembali poin panduan",
+    body: "Melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan meninjau kembali dan menyempurnakan poin-poin panduan penggunaan agar lebih lengkap serta mudah dipahami oleh pengguna."
+  },
+  {
+    date: "2026-10-23",
+    category: "User Guide",
+    title: "Memfinalisasi poin panduan Perencanaan",
+    body: "Masih melanjutkan pengerjaan user guide untuk sistem Perencanaan UNMAS dengan memfinalisasi poin-poin panduan penggunaan serta memastikan kesesuaiannya dengan diagram flowmap yang telah dibuat."
+  },
+  {
+    date: "2026-10-22",
+    category: "User Guide",
+    title: "Meninjau kelengkapan flowmap & panduan",
+    body: "Masih melanjutkan pengerjaan diagram flowmap dan user guide sistem Perencanaan UNMAS, dengan meninjau kembali kelengkapan alur proses dan panduan penggunaan agar sesuai dengan fungsi sistem yang berjalan."
+  },
+  {
+    date: "2026-10-21",
+    category: "User Guide",
+    title: "Menyelaraskan flowmap dengan panduan",
+    body: "Melanjutkan pengerjaan diagram flowmap serta user guide sistem Perencanaan UNMAS, dengan menyelaraskan alur pada flowmap dengan poin-poin panduan penggunaan agar informasinya konsisten dan mudah dipahami pengguna."
+  },
+  {
+    date: "2026-10-20",
+    category: "User Guide",
+    title: "Menyempurnakan detail alur flowmap",
+    body: "Melanjutkan pengerjaan diagram flowmap pada user guide sistem Perencanaan UNMAS dengan menyempurnakan detail alur proses serta menyesuaikannya dengan poin-poin panduan penggunaan agar lebih mudah dipahami."
+  },
+  {
+    date: "2026-10-19",
+    category: "User Guide",
+    title: "Melengkapi flowmap alur proses",
+    body: "Saya melanjutkan pengerjaan diagram flowmap pada user guide sistem Perencanaan UNMAS dengan melengkapi dan merapikan alur proses agar tahapan antar pengguna tergambar secara jelas dan konsisten."
+  },
+  {
     date: "2026-10-16",
     category: "User Guide",
     title: "Menyempurnakan diagram flowmap user guide",
@@ -276,5 +462,33 @@ const WEEKLY_SUMMARIES = {
   8: {
     title: "Diagram flow & flowmap user guide Perencanaan",
     body: "Menyempurnakan poin panduan user guide Perencanaan UNMAS, kemudian menyusun diagram flow dan flowmap untuk memvisualisasikan alur kerja antar pengguna pada sistem."
+  },
+  9: {
+    title: "Flowmap alur proses & panduan Perencanaan",
+    body: "Menyempurnakan dan menyelaraskan diagram flowmap dengan poin-poin panduan sistem Perencanaan UNMAS, lalu memfinalisasi isi panduan agar sesuai dengan fungsi sistem."
+  },
+  10: {
+    title: "Merapikan & memfinalisasi user guide Perencanaan",
+    body: "Meninjau kembali, melengkapi, dan merapikan susunan serta redaksi user guide sistem Perencanaan UNMAS hingga peninjauan akhir."
+  },
+  11: {
+    title: "User guide Perencanaan & kembali ke dashboard kepegawaian",
+    body: "Menyempurnakan isi panduan sistem Perencanaan UNMAS, lalu mulai kembali mengerjakan dashboard kepegawaian dengan melengkapi tampilan data dan grafik read-only."
+  },
+  12: {
+    title: "Panduan tiap role & diagram flow teknis",
+    body: "Merapikan susunan dan kelengkapan user guide Perencanaan UNMAS untuk setiap role, lalu mulai memetakan diagram flow teknis sistem pada modul Pagu serta Review dan Approval."
+  },
+  13: {
+    title: "Dashboard kepegawaian & flowmap modul Subsidi, Monev, dan anggaran",
+    body: "Melanjutkan tampilan dashboard kepegawaian, lalu menyelesaikan flowmap untuk modul Subsidi, Monev Realisasi, Data Master, serta alur Review dan Finalisasi Program."
+  },
+  14: {
+    title: "Menyempurnakan flowmap & menyelaraskan user guide",
+    body: "Meninjau dan menyempurnakan flowmap SIM Perencanaan, lalu menyelaraskan poin-poin panduan penggunaan dengan flowmap agar konsisten dan mudah diikuti."
+  },
+  15: {
+    title: "Revisi flowmap SIM Perencanaan",
+    body: "Memulai minggu dengan merevisi bagian flowmap SIM Perencanaan yang masih kurang tepat agar sesuai dengan kondisi sistem yang berjalan."
   }
 };
