@@ -324,39 +324,6 @@
   renderCompanyLogo();
 
   /* ---------------------------------------------------
-     GALERI KIRI-KANAN (geser / tombol panah)
-  --------------------------------------------------- */
-  (function initGallery() {
-    const g = document.getElementById("gallery");
-    const prev = document.getElementById("doc-prev");
-    const next = document.getElementById("doc-next");
-    const controls = document.getElementById("doc-controls");
-    if (!g || !prev || !next) return;
-
-    function step() {
-      const card = g.querySelector(".doc-item");
-      return card ? card.getBoundingClientRect().width + 24 : g.clientWidth * 0.8;
-    }
-    function update() {
-      const max = g.scrollWidth - g.clientWidth - 2;
-      const overflow = max > 0;
-      if (controls) controls.style.visibility = overflow ? "visible" : "hidden";
-      prev.disabled = g.scrollLeft <= 2;
-      next.disabled = g.scrollLeft >= max;
-    }
-    prev.addEventListener("click", () => g.scrollBy({ left: -step(), behavior: "smooth" }));
-    next.addEventListener("click", () => g.scrollBy({ left: step(), behavior: "smooth" }));
-    g.addEventListener("scroll", update, { passive: true });
-    g.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") { e.preventDefault(); next.click(); }
-      if (e.key === "ArrowLeft") { e.preventDefault(); prev.click(); }
-    });
-    window.addEventListener("resize", update);
-    window.addEventListener("load", update);
-    update();
-  })();
-
-  /* ---------------------------------------------------
      NAVIGASI AKTIF (scroll-spy)
   --------------------------------------------------- */
   (function initNav() {
