@@ -562,56 +562,60 @@ button { font: inherit; color: inherit; }
 .section-doc .grad { background-image: linear-gradient(120deg, var(--gray-350), var(--gray-600)); }
 .section-doc .rule { background: linear-gradient(120deg, var(--gray-350), var(--gray-500)); }
 
-.doc-controls { display: flex; gap: 10px; }
-
-.doc-btn {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.10);
-  color: #fff;
-  font-size: 20px;
-  line-height: 1;
-  cursor: pointer;
-  -webkit-backdrop-filter: blur(8px);
-          backdrop-filter: blur(8px);
-  transition: all 0.3s var(--ease);
-}
-
-.doc-btn:hover:not(:disabled) { background: linear-gradient(135deg, var(--gray-600), var(--gray-700)); border-color: transparent; transform: scale(1.08); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.40); }
-.doc-btn:disabled { opacity: 0.3; cursor: default; }
-
 .gallery {
   counter-reset: doc;
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
   padding: 28px var(--pad-x) 64px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-left: var(--pad-x);
-  scrollbar-width: none;
-  outline: none;
 }
-
-.gallery::-webkit-scrollbar { display: none; }
 
 .doc-item {
   counter-increment: doc;
   position: relative;
-  flex: 0 0 calc((100% - 24px) / 2);
-  min-width: 300px;
-  height: clamp(420px, 62vh, 560px);
   margin: 0;
+  height: clamp(420px, 62vh, 560px);
   border-radius: 28px;
   overflow: hidden;
-  scroll-snap-align: start;
   border: 1px solid rgba(255, 255, 255, 0.22);
   box-shadow: 0 22px 44px rgba(0, 0, 0, 0.45);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 
 .doc-item:hover { transform: translateY(-6px); box-shadow: 0 28px 56px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(255, 255, 255, 0.40); }
+
+.doc-item-placeholder {
+  counter-increment: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.30);
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: none;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.doc-item-placeholder:hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.8);
+  box-shadow: none;
+}
+
+.doc-placeholder-plus {
+  font-family: var(--serif);
+  font-size: 40px;
+  line-height: 1;
+}
+
+.doc-placeholder-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
 
 .doc-item img {
   position: absolute;
@@ -788,7 +792,7 @@ button { font: inherit; color: inherit; }
   .logbook-intro { position: static; }
   .about-groups { grid-template-columns: 1fr; gap: 40px; }
   .teammate-grid { grid-template-columns: repeat(2, 1fr); }
-  .doc-item { flex: 0 0 min(80vw, 420px); height: clamp(380px, 58vh, 500px); }
+  .doc-item { height: clamp(380px, 58vh, 500px); }
 }
 
 @media (max-width: 620px) {
@@ -810,5 +814,5 @@ button { font: inherit; color: inherit; }
   .hero-title { letter-spacing: 0.18em; padding-left: 0.18em; }
   .nav-link { letter-spacing: 0.16em; }
   .doc-head { align-items: center; }
-  .doc-btn { width: 42px; height: 42px; }
+  .gallery { grid-template-columns: 1fr; }
 }
