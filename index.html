@@ -13,15 +13,6 @@
 </head>
 <body>
 
-<header class="site-nav">
-  <nav aria-label="Navigasi utama">
-    <a href="#top" class="nav-link is-active" data-target="top">Beranda</a>
-    <a href="#logbook" class="nav-link" data-target="logbook">Jurnal</a>
-    <a href="#dokumentasi" class="nav-link" data-target="dokumentasi">Dokumentasi</a>
-    <a href="#tentang" class="nav-link" data-target="tentang">Tentang</a>
-  </nav>
-</header>
-
 <main>
 
   <!-- HERO -->
@@ -42,6 +33,17 @@
         Jurnal harian selama magang industri di PT Laksita Emi Saguna, sebuah
         startup pengembangan perangkat lunak dan konsultan IT di Denpasar.
       </p>
+    </div>
+  </section>
+
+    <!-- TENTANG -->
+  <section id="tentang" class="section-about">
+    <div class="about-info">
+      <h2 class="section-title">Tentang <span class="grad">magang</span></h2>
+      <span class="rule" aria-hidden="true"></span>
+      <div class="about-groups" id="about-groups">
+        <!-- profil peserta (kiri) & detail penempatan (kanan) diisi otomatis oleh script.js dari assets/config.js -->
+      </div>
     </div>
   </section>
 
@@ -94,14 +96,10 @@
         <h2 class="section-title">Dokumentasi <span class="grad">kegiatan</span></h2>
         <span class="rule" aria-hidden="true"></span>
       </div>
-      <div class="doc-controls" id="doc-controls">
-        <button class="doc-btn" id="doc-prev" aria-label="Foto sebelumnya">&larr;</button>
-        <button class="doc-btn" id="doc-next" aria-label="Foto berikutnya">&rarr;</button>
-      </div>
     </div>
-    <div class="gallery" id="gallery" tabindex="0" aria-label="Galeri dokumentasi (geser ke kiri/kanan)">
+    <div class="gallery" id="gallery" aria-label="Galeri dokumentasi">
       <!-- Tambah foto baru: salin satu blok <figure class="doc-item"> di bawah.
-           Foto tersusun berdampingan kiri-kanan dan bisa digeser. -->
+           Foto tersusun dalam grid 2 kolom. -->
       <figure class="doc-item">
         <img src="assets/images/dokumentasi.jpeg" alt="Melakukan testing untuk project Laksita" loading="lazy" />
         <figcaption class="doc-text">
@@ -120,23 +118,17 @@
         <img src="assets/images/dokumentasi3.jpeg" alt="Kunjungan 2 dosen pembimbing magang ke tempat magang" loading="lazy" />
         <figcaption class="doc-text">
           <p class="doc-date">17 November 2026</p>
-          <h3 class="doc-title">Kunjungan 2 Dosen Pembimbing ke tempat magang</h3>
+          <h3 class="doc-title">Kunjungan ke dua Dosen Pembimbing ke tempat magang</h3>
         </figcaption>
+      </figure>
+      <!-- Placeholder: ganti src di figure berikutnya saat ada foto baru,
+           atau salin blok <figure class="doc-item"> di atas untuk tambah slot lagi. -->
+      <figure class="doc-item doc-item-placeholder">
+        <span class="doc-placeholder-plus" aria-hidden="true">+</span>
+        <span class="doc-placeholder-label">Tambahkan foto</span>
       </figure>
     </div>
   </section>
-
-  <!-- TENTANG -->
-  <section id="tentang" class="section-about">
-    <div class="about-info">
-      <h2 class="section-title">Tentang <span class="grad">magang</span></h2>
-      <span class="rule" aria-hidden="true"></span>
-      <div class="about-groups" id="about-groups">
-        <!-- profil peserta (kiri) & detail penempatan (kanan) diisi otomatis oleh script.js dari assets/config.js -->
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
