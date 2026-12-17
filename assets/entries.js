@@ -8,6 +8,84 @@
 
 const LOGBOOK_ENTRIES = [
   {
+    date: "2026-12-17",
+    category: "Laporan Akhir",
+    title: "Revisi tugas akhir & laporan akhir magang",
+    body: "Melanjutkan pengerjaan revisi tugas akhir magang serta meneruskan penyusunan laporan akhir magang."
+  },
+  {
+    date: "2026-12-16",
+    category: "Laporan Akhir",
+    title: "Revisi tugas akhir & laporan akhir magang",
+    body: "Melakukan pengerjaan revisi tugas akhir magang serta meneruskan penyusunan laporan akhir magang."
+  },
+  {
+    date: "2026-12-15",
+    category: "Laporan Akhir",
+    title: "Merapikan & melengkapi laporan akhir magang",
+    body: "Melanjutkan pengerjaan tugas akhir magang serta meneruskan penyusunan laporan akhir magang dengan merapikan dan melengkapi bagian-bagian laporan yang masih perlu disempurnakan."
+  },
+  {
+    date: "2026-12-14",
+    category: "Laporan Akhir",
+    title: "Dashboard SIMPEG & melengkapi isi laporan akhir",
+    body: "Melanjutkan pengerjaan tugas akhir magang dengan menyempurnakan dashboard SIMPEG serta melengkapi isi laporan akhir magang agar sesuai dengan kegiatan dan hasil pekerjaan yang telah dilakukan."
+  },
+  {
+    date: "2026-12-11",
+    category: "Laporan Akhir",
+    title: "Menyempurnakan dashboard SIMPEG & menyusun laporan akhir",
+    body: "Melanjutkan pengerjaan tugas akhir magang dengan menyempurnakan dashboard SIMPEG, sekaligus mengerjakan laporan akhir magang dengan menyusun dan melengkapi isi laporan berdasarkan dokumentasi kegiatan yang telah dilakukan."
+  },
+  {
+    date: "2026-12-10",
+    category: "Laporan Akhir",
+    title: "Tugas akhir magang & mulai menyusun laporan akhir",
+    body: "Masih melanjutkan pengerjaan tugas akhir magang serta mulai menyusun laporan akhir magang."
+  },
+  {
+    date: "2026-12-09",
+    category: "Dashboard",
+    title: "Menyempurnakan tampilan & memeriksa data dashboard SIMPEG",
+    body: "Melanjutkan pengerjaan dashboard SIMPEG dengan menyempurnakan tampilan serta memeriksa kembali kesesuaian data dan grafik kepegawaian yang ditampilkan agar akurat."
+  },
+  {
+    date: "2026-12-08",
+    category: "Dashboard",
+    title: "Melengkapi fitur & tampilan dashboard SIMPEG",
+    body: "Melanjutkan pengerjaan dashboard SIMPEG dengan melengkapi fitur dan tampilan pada dashboard kepegawaian, serta memastikan data yang ditampilkan sudah sesuai dengan kebutuhan yang telah ditentukan."
+  },
+  {
+    date: "2026-12-07",
+    category: "User Guide",
+    title: "Revisi flowmap berdasarkan masukan",
+    body: "Mengerjakan revisi flowmap SIM Perencanaan dengan menyesuaikan kembali alur proses pada diagram berdasarkan masukan yang ada, agar lebih akurat dan sesuai dengan kondisi sistem yang berjalan."
+  },
+  {
+    date: "2026-12-04",
+    category: "Dashboard",
+    title: "Menyempurnakan tampilan data & grafik dashboard SIMPEG",
+    body: "Melanjutkan pengerjaan proyek dashboard SIMPEG dengan menyempurnakan tampilan data dan grafik kepegawaian pada dashboard agar informasi yang ditampilkan lebih lengkap, akurat, dan mudah dibaca."
+  },
+  {
+    date: "2026-12-03",
+    category: "User Guide",
+    title: "Menyesuaikan user guide dengan flowmap terbaru",
+    body: "Melakukan revisi pada user guide SIM Perencanaan dengan menyesuaikan isi panduan dengan flowmap yang baru diperbarui, agar alur proses dan penjelasan penggunaan sistem tetap selaras dan konsisten."
+  },
+  {
+    date: "2026-12-02",
+    category: "User Guide",
+    title: "Memeriksa ulang diagram flowmap hasil revisi",
+    body: "Masih melanjutkan revisi flowmap SIM Perencanaan dengan memeriksa ulang setiap diagram yang telah diperbaiki, serta memastikan keterangan peran dan alur persetujuan sudah sesuai dengan proses yang berjalan pada sistem."
+  },
+  {
+    date: "2026-12-01",
+    category: "User Guide",
+    title: "Merapikan tata letak diagram flowmap",
+    body: "Masih melanjutkan revisi flowmap SIM Perencanaan dengan merapikan kembali tata letak diagram serta menyesuaikan alur proses pada beberapa modul agar lebih jelas dan konsisten."
+  },
+  {
     date: "2026-11-30",
     category: "User Guide",
     title: "Revisi flowmap SIM Perencanaan",
@@ -488,7 +566,15 @@ const WEEKLY_SUMMARIES = {
     body: "Meninjau dan menyempurnakan flowmap SIM Perencanaan, lalu menyelaraskan poin-poin panduan penggunaan dengan flowmap agar konsisten dan mudah diikuti."
   },
   15: {
-    title: "Revisi flowmap SIM Perencanaan",
-    body: "Memulai minggu dengan merevisi bagian flowmap SIM Perencanaan yang masih kurang tepat agar sesuai dengan kondisi sistem yang berjalan."
+    title: "Revisi flowmap & user guide SIM Perencanaan, dashboard SIMPEG",
+    body: "Merevisi flowmap SIM Perencanaan (tata letak, alur proses, dan keterangan peran), menyelaraskan user guide dengan flowmap terbaru, lalu melanjutkan tampilan data dan grafik dashboard SIMPEG."
+  },
+  16: {
+    title: "Dashboard SIMPEG & mulai laporan akhir magang",
+    body: "Merevisi flowmap berdasarkan masukan, menyempurnakan dashboard SIMPEG (fitur, tampilan, kesesuaian data dan grafik), serta mulai mengerjakan tugas akhir dan menyusun laporan akhir magang."
+  },
+  17: {
+    title: "Revisi tugas akhir & penyusunan laporan akhir magang",
+    body: "Menyempurnakan dashboard SIMPEG, merapikan dan melengkapi isi laporan akhir magang, serta mengerjakan revisi tugas akhir magang."
   }
 };
